@@ -1,0 +1,5 @@
+algoritma,hasil_dilaporkan,akurasi_persen,sumber,selisih_mmas_poin,mmas_unggul
+MMAS + 2-Opt (penelitian ini),Panjang tur 139018,99.0384,-,-,-
+SA,Panjang tur 169.782,76.6962,Abdul-Niby et al. (2016),22.3423,True
+GA,Panjang tur 183.421,66.7909,Abdul-Niby et al. (2016),32.2476,True
+AS,"Panjang tur 186.813,1",64.3273,Jabbar (2018),34.7111,True

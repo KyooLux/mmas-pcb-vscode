@@ -1,0 +1,5 @@
+dataset,varian,jumlah_run,optimum,terbaik_min,median,rata_rata,terburuk_maks,simpangan_baku,akurasi_terbaik,akurasi_median,akurasi_rata_rata,akurasi_terburuk,simpangan_baku_akurasi,mencapai_optimum,waktu_rata_rata_detik,target_akurasi,lulus_kriteria,folder
+pcb442,MMAS + 2-Opt,30,50778,50931,50986.5,50998.73,51154,68.71,99.6987,99.5894,99.5653,99.2595,0.1353,0,9.951,92.8682,True,C:\Downloads\mmas-pcb-vscode\mmas-pcb-vscode\hasil\pcb442
+pcb442,MMAS tanpa 2-Opt,30,50778,52118,53273.5,53391.23,56206,765.31,97.3611,95.0855,94.8536,89.3103,1.5072,0,7.014,,,C:\Downloads\mmas-pcb-vscode\mmas-pcb-vscode\hasil\pcb442_tanpa2opt
+pcb1173,MMAS + 2-Opt,30,56892,56994,57227.0,57231.7,57602,143.27,99.8207,99.4112,99.4029,98.752,0.2518,0,74.938,,,C:\Downloads\mmas-pcb-vscode\mmas-pcb-vscode\hasil\pcb1173
+pcb3038,MMAS + 2-Opt,30,137694,139018,139663.0,139600.5,140121,313.32,99.0384,98.57,98.6154,98.2374,0.2275,0,466.808,,,C:\Downloads\mmas-pcb-vscode\mmas-pcb-vscode\hasil\pcb3038

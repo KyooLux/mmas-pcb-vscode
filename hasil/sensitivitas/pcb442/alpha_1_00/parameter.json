@@ -1,0 +1,26 @@
+{
+  "instans": "pcb442",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "parameter": {
+    "jumlah_semut": 25,
+    "alpha": 1.0,
+    "beta": 2.0,
+    "rho": 0.8,
+    "iterasi_maks": 1000,
+    "ukuran_kandidat": 20,
+    "pakai_2opt": true,
+    "batas_waktu": 0.0,
+    "berhenti_saat_optimum": true
+  }
+}

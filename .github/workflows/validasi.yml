@@ -1,0 +1,32 @@
+name: Validasi
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Pemeriksaan format
+        run: |
+          pip install pre-commit
+          pre-commit run --all-files
+      - name: Instal dependensi
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Pemeriksaan tipe (mypy)
+        run: |
+          pip install mypy
+          mypy mmas_pcb --ignore-missing-imports
+      - name: Unit test
+        run: |
+          pip install pytest
+          MPLBACKEND=Agg pytest

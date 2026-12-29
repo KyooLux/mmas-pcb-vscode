@@ -1,0 +1,25 @@
+# Data mentah TSPLIB/KiCad dan keluaran eksperimen tidak diubah oleh hook
+exclude: ^(hasil|data|contoh)/
+repos:
+- repo: https://github.com/ambv/black
+  rev: 25.1.0
+  hooks:
+  - id: black
+- repo: https://github.com/pre-commit/pre-commit-hooks
+  rev: v6.0.0
+  hooks:
+  - id: check-yaml
+  - id: check-toml
+  - id: check-ast
+  - id: end-of-file-fixer
+    exclude: \.ipynb$
+  - id: trailing-whitespace
+  - id: check-merge-conflict
+  - id: check-added-large-files
+    args:
+    - --maxkb=10000
+- repo: https://github.com/Lucas-C/pre-commit-hooks
+  rev: v1.5.5
+  hooks:
+    -   id: remove-crlf
+    -   id: remove-tabs

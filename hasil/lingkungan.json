@@ -1,0 +1,8 @@
+{
+  "Prosesor": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+  "Jumlah inti logis": "16",
+  "Memori (RAM)": "15,3 GB",
+  "Sistem operasi": "Windows 11 (AMD64)",
+  "Python": "3.14.8",
+  "Pustaka": "NumPy 2.5.4, Numba 0.68.0, Matplotlib 3.11.2, pandas 3.0.6, SciPy 1.18.1"
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Lingkungan virtual
+.venv/
+venv/
+env/
+
+# Cache alat pengembangan
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Keluaran eksperimen (dibuat ulang oleh notebook atau CLI)
+hasil/

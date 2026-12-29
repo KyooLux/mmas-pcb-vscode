@@ -1,0 +1,5 @@
+algoritma,hasil_dilaporkan,akurasi_persen,sumber,selisih_mmas_poin,mmas_unggul
+MMAS + 2-Opt (penelitian ini),Panjang tur 51610,98.3615,-,-,-
+GA,"Panjang tur 54.424,78",92.8182,Halim and Ismail (2019),5.5433,True
+SA,"Panjang tur 56.207,01",89.3083,Halim and Ismail (2019),9.0532,True
+ACO,Panjang tur 62.543,76.8305,Halim and Ismail (2019),21.531,True
